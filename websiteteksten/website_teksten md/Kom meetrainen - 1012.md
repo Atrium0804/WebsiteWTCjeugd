@@ -5,7 +5,7 @@ kanaal: websitetekst
 intentie: uitnodigen
 clubapp artikel-id: 1012
 paginacode: jeugd_proeftraining
-versie: '1.6'
+versie: '1.7'
 ---
 
 Benieuwd of wielrennen of veldrijden bij WTC Woerden iets voor je kind is? Kom dan eens gratis meetrainen!
@@ -18,7 +18,7 @@ We trainen in Woerden. Ook kinderen uit omliggende dorpen, zoals Harmelen, Montf
 
 ## Is wielrennen iets voor mijn kind?
 
-Zoek je voor je kind een leuke buitensport, naast of in plaats van een teamsport? Bij WTC Woerden sporten kinderen van 7 tot 14 jaar het hele jaar door buiten. In het wegseizoen fietsen we op de racefiets, in het veldseizoen crossen we door gras, modder en zand. Een eigen fiets is niet nodig: we hebben leenfietsen en helmen. Proeftrainen is gratis en op elk moment van het jaar mogelijk.
+Zoek je voor je kind een leuke buitensport, naast of in plaats van een teamsport? Bij WTC Woerden sporten kinderen vanaf 7 jaar het hele jaar door buiten. In het wegseizoen fietsen we op de racefiets, in het veldseizoen crossen we door gras, modder en zand. Een eigen fiets is niet nodig: we hebben leenfietsen en helmen. Proeftrainen is gratis en op elk moment van het jaar mogelijk.
 
 ## Trainingen en tijden
 

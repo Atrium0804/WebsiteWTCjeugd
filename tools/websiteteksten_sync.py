@@ -419,7 +419,7 @@ def pandoc(md: str) -> str:
         )
     except FileNotFoundError:
         sys.exit("pandoc niet gevonden; installeer pandoc (https://pandoc.org/installing.html)")
-    return result.stdout.decode("utf-8")
+    return result.stdout.decode("utf-8").replace("\r\n", "\n")
 
 
 def new_tag(soup: BeautifulSoup, name: str, **attrs) -> Tag:
